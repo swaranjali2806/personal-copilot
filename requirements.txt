@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+chromadb
+sentence-transformers
+rank_bm25
+unstructured
+pypdf
+markdown
+youtube-transcript-api
+gradio
+python-dotenv
