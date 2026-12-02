@@ -1,5 +1,5 @@
 {
-  "active_id": "b7dc39dc",
+  "active_id": "c2229614",
   "conversations": {
     "c2c2b4c3": {
       "id": "c2c2b4c3",
@@ -291,11 +291,11 @@
         }
       ]
     },
-    "05e1dfe6": {
-      "id": "05e1dfe6",
+    "269f84c2": {
+      "id": "269f84c2",
       "title": "hii",
-      "created_at": "2026-09-06T22:10:05.244108",
-      "updated_at": "2026-10-30T22:04:04.663472",
+      "created_at": "2026-12-02T23:34:20.168624",
+      "updated_at": "2026-12-02T23:34:20.168624",
       "messages": [
         {
           "role": "user",
@@ -303,199 +303,58 @@
         },
         {
           "role": "assistant",
-          "content": "Hello! How can I help you today?"
-        },
-        {
-          "role": "user",
-          "content": "hiiiii"
-        },
-        {
-          "role": "assistant",
-          "content": "I’m sorry, but I don’t have any information in your knowledge base that addresses that."
-        },
-        {
-          "role": "user",
-          "content": "hii"
-        },
-        {
-          "role": "assistant",
-          "content": "Hi there! 👋 I’m your Personal Knowledge Co‑Pilot, ready to help you explore and make the most of the notes, PDFs, and bookmarks you’ve saved. What would you like to dive into today?"
-        },
-        {
-          "role": "user",
-          "content": "ok"
-        },
-        {
-          "role": "assistant",
-          "content": "Got it! Whenever you’re ready, just let me know what you’d like to explore or any question you have from your saved notes. I’m here to help!"
-        },
-        {
-          "role": "user",
-          "content": "what i need to learn next"
-        },
-        {
-          "role": "assistant",
-          "content": "**Based on your current study schedule, the next learning activity is:**\n\n- **Sunday – Interview prep + Resume**  \n  *Focus:* Reviewing interview questions, polishing your resume, and practicing responses.  \n  *Source:* [Professional_Weekly_AI_Study_Plan.pdf]\n\n**If you’re looking to add a new topic after that, consider the following areas highlighted in your AI Engineering notes:**\n\n| Next Topic | Why it’s useful | Where it fits in your plan |\n|------------|-----------------|----------------------------|\n| **Machine Learning** | Core foundation for many AI projects. | Could be added after your end‑to‑end AI project or before interview prep. |\n| **LLMs (Large Language Models)** | Essential for building advanced generative AI. | Fits after LangChain + RAG or LangGraph work. |\n| **Embeddings & Vector Databases** | Key for efficient RAG pipelines. | Builds on your RAG experience. |\n| **APIs** | Needed to integrate external services and deploy models. | Useful before or after your end‑to‑end project. |\n| **Agentic AI** | Emerging area for autonomous agents. | Could follow LangGraph + AI Agents. |\n\nFeel free to let me know which of these you’d like to dive into next, or if you have another specific goal in mind!"
-        },
-        {
-          "role": "user",
-          "content": "hiii"
-        },
-        {
-          "role": "assistant",
-          "content": "Hi! 👋 I’m here and ready to help you explore your notes, PDFs, and bookmarks. What would you like to dive into today?"
-        },
-        {
-          "role": "user",
-          "content": "hii"
-        },
-        {
-          "role": "assistant",
-          "content": "Hello! 👋 I’m your Personal Knowledge Co‑Pilot, ready to help you explore and make the most of the notes, PDFs, and bookmarks you’ve saved. What would you like to dive into today?"
-        },
-        {
-          "role": "user",
-          "content": "why aree ugiving so late response"
-        },
-        {
-          "role": "assistant",
-          "content": "I’m sorry if it feels like I’m taking a while to reply. I’m here to help—just let me know what you’d like to work on or any question you have, and I’ll get right to it!"
-        },
-        {
-          "role": "user",
-          "content": "so what is my to do list"
-        },
-        {
-          "role": "assistant",
-          "content": "Here’s a quick “to‑do” snapshot based on the schedule you’ve saved in your knowledge base:\n\n| Day | Time Slot | Task | Purpose | Source |\n|-----|-----------|------|---------|--------|\n| **Monday** | 8:30 – 9:20 | Learn new concepts (Advanced Python & OOP) | Deepen Python skills | [Professional_Weekly_AI_Study_Plan.pdf] |\n| | 9:30 – 10:20 | Practice (Python coding) | Hands‑on coding | [Professional_Weekly_AI_Study_Plan.pdf] |\n| **Tuesday** | 8:30 – 9:20 | Learn (SQL – Joins, CTE, Windows) | SQL fundamentals | [Professional_Weekly_AI_Study_Plan.pdf] |\n| | 9:30 – 10:20 | Practice (SQL problems) | Apply SQL concepts | [Professional_Weekly_AI_Study_Plan.pdf] |\n| **Wednesday** | 8:30 – 9:20 | Learn (Pandas & NumPy) | Data analysis tools | [Professional_Weekly_AI_Study_Plan.pdf] |\n| | 9:30 – 10:20 | Practice (Data analysis) | Hands‑on data work | [Professional_Weekly_AI_Study_Plan.pdf] |\n| **Thursday** | 8:30 – 9:20 | Learn (LangChain + RAG) | RAG pipeline basics | [Professional_Weekly_AI_Study_Plan.pdf] |\n| | 9:30 – 10:20 | Practice (Mini RAG project) | Build a small RAG demo | [Professional_Weekly_AI_Study_Plan.pdf] |\n| **Friday** | 8:30 – 9:20 | Learn (LangGraph + AI Agents) | Agentic AI workflow | [Professional_Weekly_AI_Study_Plan.pdf] |\n| | 9:30 – 10:20 | Practice (Workflow building) | Create agent workflows | [Professional_Weekly_AI_Study_Plan.pdf] |\n| **Saturday** | 8:30 – 9:20 | Learn (End‑to‑end AI project) | Full project cycle | [Professional_Weekly_AI_Study_Plan.pdf] |\n| | 9:30 – 10:20 | Practice (GitHub + Documentation) | Version control & docs | [Professional_Weekly_AI_Study_Plan.pdf] |\n| **Sunday** | 8:30 – 9:20 | Learn (Interview prep + Resume) | Job‑search readiness | [Professional_Weekly_AI_Study_Plan.pdf] |\n| | 9:30 – 10:20 | Practice (Job applications + Revision) | Apply & review | [Professional_Weekly_AI_Study_Plan.pdf] |\n\n**Daily Routine (Weekdays)**  \n- 7:30 – 8:30 am: Morning routine (wake up, water, stretch, bath, breakfast) – *Start fresh*  \n- 8:30 – 9:20 am: Learn new concepts – *Deep learning*  \n- 9:20 – 9:30 am: Break – *Recharge*  \n- 9:30 – 10:20 am: Coding / Practice – *Hands‑on skills*  \n- 10:20 – 10:30 am: Notes & Revision – *Retention*  \n- 10:30 – 11:00 am: Leave for office – *Commute*  \n- 12:00 – 4:30 pm: Office work  \n- 4:30 – 5:30 pm: Travel home – *Podcast / Reading*  \n- 6:00 – 10:00 pm: Office login – *Work*  \n- 10:00 – 11:00 pm: Dinner, revision, journal, sleep prep – *Wind down*  \n\nFeel free to adjust the times or swap days if something else comes up!"
+          "content": "An error occurred while generating a response: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable"
         }
       ],
-      "sources": [
-        {
-          "page_content": "Professional Weekly Work & AI Study Schedule\nWeekday Daily Routine\nTime\nActivity\nPurpose\n7:30–8:30\nMorning routine (wake up, water, stretch, bath, breakfast)\nStart fresh\n8:30–9:20\nLearn new concepts\nDeep learning\n9:20–9:30\nBreak\nRecharge\n9:30–10:20\nCoding / Practice\nHands-on skills\n10:20–10:30\nNotes & Revision\nRetention\n10:30–11:00\nLeave for office\nCommute\n12:00–4:30\nOffice\nWork\n4:30–5:30\nTravel home\nPodcast / Reading\n6:00–10:00\nOffice login\nWork\n10:00–11:00\nDinner, revision, journal, sleep prep\nWind down\nWeekly Study Plan\nDay\n8:30–9:20 Learn\n9:30–10:20 Practice\nMonday\nAdvanced Python & OOP\nPython coding\nTuesday\nSQL (Joins, CTE, Windows)\nSQL problems\nWednesday\nPandas & NumPy\nData analysis",
-          "metadata": {
-            "date_added": "2026-09-06T20:41:07.279922",
-            "page": 1,
-            "title": "(anonymous)",
-            "source_name": "Professional_Weekly_AI_Study_Plan.pdf",
-            "source_type": "pdf",
-            "source": "data\\pdfs\\Professional_Weekly_AI_Study_Plan.pdf",
-            "subject": "(unspecified)",
-            "total_pages": 1,
-            "author": "(anonymous)",
-            "trapped": "/False",
-            "creationdate": "2026-08-02T15:06:33+00:00",
-            "keywords": "",
-            "producer": "ReportLab PDF Library - (opensource)",
-            "moddate": "2026-08-02T15:06:33+00:00",
-            "page_label": "1",
-            "creator": "(unspecified)"
-          }
-        },
-        {
-          "page_content": "Sample Knowledge Document\n\nIntroduction\n\nThis is a sample Markdown document for testing document ingestion.\n\nPython\n\nPython is widely used for data science, machine learning, automation, and AI development.\n\nRAG\n\nRetrieval-Augmented Generation (RAG) combines information retrieval with large language models.\n\nA typical RAG pipeline is: 1. Load documents 2. Split documents into chunks 3. Generate embeddings 4. Store embeddings in a vector database 5. Retrieve relevant chunks 6. Generate an answer using an LLM",
-          "metadata": {
-            "source": "data\\markdown\\sample.md",
-            "source_type": "markdown_note",
-            "source_name": "sample.md",
-            "date_added": "2026-09-06T21:56:27.933302"
-          }
-        },
-        {
-          "page_content": "Python coding\nTuesday\nSQL (Joins, CTE, Windows)\nSQL problems\nWednesday\nPandas & NumPy\nData analysis\nThursday\nLangChain + RAG\nMini RAG project\nFriday\nLangGraph + AI Agents\nWorkflow building\nSaturday\nEnd-to-end AI project\nGitHub + Documentation\nSunday\nInterview prep + Resume\nJob applications + Revision",
-          "metadata": {
-            "trapped": "/False",
-            "moddate": "2026-08-02T15:06:33+00:00",
-            "source": "data\\pdfs\\Professional_Weekly_AI_Study_Plan.pdf",
-            "page_label": "1",
-            "subject": "(unspecified)",
-            "keywords": "",
-            "total_pages": 1,
-            "creationdate": "2026-08-02T15:06:33+00:00",
-            "page": 1,
-            "source_name": "Professional_Weekly_AI_Study_Plan.pdf",
-            "title": "(anonymous)",
-            "creator": "(unspecified)",
-            "source_type": "pdf",
-            "date_added": "2026-09-06T20:41:07.279922",
-            "producer": "ReportLab PDF Library - (opensource)",
-            "author": "(anonymous)"
-          }
-        },
-        {
-          "page_content": "AI Engineering Notes\n\nAI engineering combines software engineering, machine learning, data processing, and generative AI.\n\nImportant Areas\n\nPython\n\nSQL\n\nMachine Learning\n\nLLMs\n\nEmbeddings\n\nVector Databases\n\nRAG\n\nAPIs\n\nAgentic AI\n\nRAG\n\nRAG retrieves relevant information from a knowledge base before asking an LLM to generate an answer.",
-          "metadata": {
-            "source_name": "ai_notes.md",
-            "source": "data\\markdown\\ai_notes.md",
-            "date_added": "2026-09-06T20:41:19.385299",
-            "source_type": "markdown_note"
-          }
-        },
-        {
-          "page_content": "Bookmark: FastAPI Documentation\nURL: https://fastapi.tiangolo.com/\nNote: FastAPI documentation",
-          "metadata": {
-            "date_added": "2026-09-06T20:41:19.463385",
-            "url": "https://fastapi.tiangolo.com/",
-            "source_type": "bookmark",
-            "source_name": "FastAPI Documentation"
-          }
-        },
-        {
-          "page_content": "Bookmark: LangChain Documentation\nURL: https://python.langchain.com/\nNote: LangChain learning resources",
-          "metadata": {
-            "url": "https://python.langchain.com/",
-            "source_type": "bookmark",
-            "source_name": "LangChain Documentation",
-            "date_added": "2026-09-06T21:56:27.933302"
-          }
-        }
-      ]
+      "sources": []
     },
-    "b7dc39dc": {
-      "id": "b7dc39dc",
-      "title": "bro",
-      "created_at": "2026-10-30T22:38:47.952771",
-      "updated_at": "2026-12-02T22:44:28.327136",
+    "a7dca9c2": {
+      "id": "a7dca9c2",
+      "title": "hii",
+      "created_at": "2026-12-02T23:38:38.229260",
+      "updated_at": "2026-12-02T23:38:38.229260",
       "messages": [
-        {
-          "role": "user",
-          "content": "bro"
-        },
-        {
-          "role": "assistant",
-          "content": "Hey! 👋 I'm here to help you dive into your personal knowledge base whenever you need. Just let me know what you'd like to explore!"
-        },
-        {
-          "role": "user",
-          "content": "tell me abt book marks"
-        },
-        {
-          "role": "assistant",
-          "content": "Here’s a quick rundown of the bookmarks you’ve saved:\n\n| Bookmark | URL | Note |\n|----------|-----|------|\n| **Python Documentation** | https://docs.python.org/3/ | Official Python documentation |\n| **LangChain Documentation** | https://python.langchain.com/ | LangChain learning resources |\n| **FastAPI Documentation** | https://fastapi.tiangolo.com/ | FastAPI documentation |\n\nThese bookmarks point to the primary documentation sites for Python, LangChain, and FastAPI, respectively. Let me know if you’d like more details or want to explore any of them further!"
-        },
-        {
-          "role": "user",
-          "content": "okayy thankyuu so hwt a utub video sayss"
-        },
-        {
-          "role": "assistant",
-          "content": "I couldn’t find information about that in your personal knowledge base."
-        },
-        {
-          "role": "user",
-          "content": "okay tell me abt that notes"
-        },
-        {
-          "role": "assistant",
-          "content": "Here’s a concise summary of the two markdown notes you’ve saved:\n\n---\n\n### 1. **sample.md**  \n- **Purpose**: A test document for document ingestion.  \n- **Sections**  \n  - **Introduction** – brief opening.  \n  - **Python** – notes that Python is widely used for data science, machine learning, automation, and AI development.  \n  - **RAG** – explains Retrieval‑Augmented Generation.  \n    - **Typical RAG pipeline**:  \n      1. Load documents  \n      2. Split documents into chunks  \n      3. Generate embeddings  \n      4. Store embeddings in a vector database  \n      5. Retrieve relevant chunks  \n      6. Generate an answer using an LLM.  \n- **Key takeaway**: Demonstrates how to structure a simple RAG workflow.  \n\n[Sample Knowledge Document – sample.md]\n\n---\n\n### 2. **ai_notes.md**  \n- **Title**: *AI Engineering Notes*  \n- **Core theme**: Overview of the main disciplines that intersect in AI engineering.  \n- **Important Areas**  \n  - Python  \n  - SQL  \n  - Machine Learning  \n  - LLMs (Large Language Models)  \n  - Embeddings  \n  - Vector Databases  \n  - RAG (retrieval‑augmented generation) – defined as retrieving relevant information from a knowledge base before asking an LLM to generate an answer.  \n  - APIs  \n  - Agentic AI  \n- **Key takeaway**: Lists the foundational skills and concepts needed for building AI‑powered systems.  \n\n[AI Engineering Notes – ai_notes.md]\n\n---\n\nLet me know if you’d like a deeper dive into any of these topics or if you want to see how they connect to your other resources!"
-        },
         {
           "role": "user",
           "content": "hii"
         },
         {
           "role": "assistant",
-          "content": "⚠️ An error occurred while generating response: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable"
+          "content": "An error occurred while generating a response: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable"
+        }
+      ],
+      "sources": []
+    },
+    "7febc74e": {
+      "id": "7febc74e",
+      "title": "hii",
+      "created_at": "2026-12-02T23:41:09.980063",
+      "updated_at": "2026-12-02T23:41:09.980063",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hii"
+        },
+        {
+          "role": "assistant",
+          "content": "An error occurred while generating a response: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable"
+        }
+      ],
+      "sources": []
+    },
+    "c2229614": {
+      "id": "c2229614",
+      "title": "hii",
+      "created_at": "2026-12-02T23:45:11.897440",
+      "updated_at": "2026-12-02T23:45:11.897440",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hii"
+        },
+        {
+          "role": "assistant",
+          "content": "An error occurred while generating a response: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable"
         }
       ],
       "sources": []
