@@ -7,3 +7,10 @@ chroma_db/
 .gradio/
 .pytest_cache/
 logs/
+
+.env
+chroma_db/
+__pycache__/
+.venv/
+venv/
+data/conversations.json
