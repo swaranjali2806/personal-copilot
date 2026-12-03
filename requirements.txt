@@ -15,7 +15,7 @@ pypdf==6.14.2
 python-dotenv==1.0.1
 rank-bm25==0.2.2
 sentence-transformers==3.1.1
-torch==2.4.1+cpu
+torch==2.4.1
 unstructured==0.27.37
 unstructured-client==0.47.0
 youtube-transcript-api==1.2.5
