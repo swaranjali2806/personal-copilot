@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: personal-copilot
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python ingestion/build_index.py
+    startCommand: python app.py
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GRADIO_SHARE
+        value: "false"
+      - key: GRADIO_SERVER_NAME
+        value: "0.0.0.0"
