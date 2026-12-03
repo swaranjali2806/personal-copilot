@@ -1125,8 +1125,10 @@ with gr.Blocks(title="Personal Knowledge Co-Pilot", fill_height=True) as demo:
 if __name__ == "__main__":
     share_link = os.getenv("GRADIO_SHARE", "false").lower() in ("true", "1", "yes")
     demo.launch(
-        css=CUSTOM_CSS,
-        theme=gr.themes.Base(),
-        share=share_link,
-        allowed_paths=[ASSETS_DIR, tempfile.gettempdir()],
-    )
+    css=CUSTOM_CSS,
+    theme=gr.themes.Base(),
+    share=share_link,
+    server_name="0.0.0.0",
+    server_port=7860,
+    allowed_paths=[ASSETS_DIR, tempfile.gettempdir()],
+)
